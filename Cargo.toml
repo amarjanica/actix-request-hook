@@ -16,13 +16,14 @@ name = "actix_request_hook"
 path = "src/lib.rs"
 
 [dependencies]
-actix-web = "4.0.1"
+actix-web = { version = "4.0.1", default-features = false }
 actix-http = "3"
 uuid = { version = "0.8.1", features = ["v4"] }
 regex = "1.6.0"
 futures-util = "0.3.7"
 
 [dev-dependencies]
+actix-web = { version = "4.0.1", default-features = false, features = ["macros"] }
 serde_json = "1.0"
 serde = { version = "1", features = ["derive"] }
 serde_derive = "1.0.116"
